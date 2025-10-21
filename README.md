@@ -1,1 +1,1 @@
-# Gyan-y
+# Gyanpy
